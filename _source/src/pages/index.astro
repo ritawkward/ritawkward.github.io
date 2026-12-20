@@ -14,7 +14,7 @@ import papers from '../papers.json'
 <header class="wrap">
 <a class="brand" href="#home"><svg viewBox="0 0 44 42" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M32 25a15 15 0 0 1-18-19A16 16 0 0 0 6 29M2 32c13-12 27 8 40-7M8 36c10-6 19 5 29-3"/><path d="M27 2q0 9 8 9-8 0-8 9 0-9-8-9 8 0 8-9" fill="currentColor" stroke="none"/></svg>Rita Wang</a>
 <div class="right">
-<nav id="nav"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a><button class="inline" onclick="cv()">CV <i data-icon="arrow"></i></button></nav>
+<nav id="nav"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact</a><a class="inline" href="/Rita-Wang-CV.pdf?v=21c1bd77" target="_blank" rel="noopener noreferrer">CV <i data-icon="arrow"></i></a></nav>
 <div class="switch" role="group" aria-label="Color theme, automatic by local time until manually changed"><button aria-pressed="false" onclick="theme(true)"><i data-icon="sun"></i>Day</button><button aria-pressed="true" onclick="theme(false)"><i data-icon="moon"></i>Night</button></div>
 <button class="menu" aria-controls="nav" aria-label="Menu" aria-expanded="false" onclick="menu()"><svg viewBox="0 0 24 18" stroke="currentColor" stroke-width="1.5"><path d="M1 5h22M1 13h22"/></svg></button></div>
 </header>
@@ -23,7 +23,7 @@ import papers from '../papers.json'
 <div class="label">Sleep &amp; circadian health</div>
 <h1>Rita <span>Wang</span></h1>
 <p>I’m a PhD student in Public Health at the <strong>University of Utah.</strong> I study how time trade-offs and time management shape sleep and how sleep relates to cancer and cardiometabolic health.</p>
-<div class="actions"><a class="more" href="#research">Explore research <i data-icon="down"></i></a><button class="inline" onclick="cv()">View CV <i data-icon="arrow"></i></button></div>
+<div class="actions"><a class="more" href="#research">Explore research <i data-icon="down"></i></a><a class="inline" href="/Rita-Wang-CV.pdf?v=21c1bd77" target="_blank" rel="noopener noreferrer">View CV <i data-icon="arrow"></i></a></div>
 </div>
 <button class="dial" onclick="toggleDial()" title="Switch between moon and portrait" aria-label="Show portrait inside the 24-hour dial">
 <svg class="clock" viewBox="0 0 500 500" aria-hidden="true"></svg>
@@ -39,7 +39,7 @@ import papers from '../papers.json'
 <p>I’m a PhD student in Public Health and a graduate research assistant in the Behavioral Sleep Medicine Lab at the University of Utah.</p>
 <p>I work on the Sweet Dreams Study, a partnership between researchers and community health workers in four Utah communities. The study examines how patterns of time use and sleep relate to cardiometabolic health among women of color, with the goal of informing a community-based sleep intervention.</p>
 <div class="edu"><div>University of Utah <em>PhD in Public Health, in progress</em></div><div>Emory University <em>MSPH in Epidemiology, 2026</em></div><div>University of Virginia <em>BA in Biology, 2024</em></div></div>
-<button class="more" onclick="cv()">Curriculum vitae <i data-icon="arrow"></i></button></div>
+<a class="more" href="/Rita-Wang-CV.pdf?v=21c1bd77" target="_blank" rel="noopener noreferrer">Curriculum vitae <i data-icon="arrow"></i></a></div>
 </div></section>
 <section id="research"><div class="wrap split"><div><span class="num">Selected work</span><h2>Research</h2></div><div>
 {projects.map((p,i)=>
@@ -58,5 +58,5 @@ import papers from '../papers.json'
 <div id="papers">{papers.map(item=><Paper item={item}/>)}</div></div></div></section>
 <footer id="contact"><div class="wrap"><div class="num">Contact</div><div class="contact"><a href="mailto:rita.wang@utah.edu">rita.wang@utah.edu</a><div class="social"><a href="https://www.linkedin.com/in/tianran-wang-764908184/">LinkedIn</a><a href="https://github.com/ritawkward">GitHub</a></div></div>
 <div class="foot">© Rita Wang 2026 <button class="paw" onclick="pet(0)" aria-label="My Pets" title="My Pets"><svg viewBox="0 0 24 22" fill="currentColor"><ellipse cx="4" cy="9" rx="2.4" ry="3.3" transform="rotate(-26 4 9)"/><ellipse cx="9" cy="4.5" rx="2.4" ry="3.5"/><ellipse cx="15.5" cy="4.5" rx="2.4" ry="3.5"/><ellipse cx="20" cy="9" rx="2.4" ry="3.3" transform="rotate(26 20 9)"/><path d="M5 15Q12 4 19 15Q23 23 13 20Q12 19 10 20Q1 23 5 15"/></svg></button><a href="#home" class="inline">Back to top <i data-icon="up"></i></a></div></div></footer>
-<dialog aria-labelledby="dialogtitle"><div class="pages"><span class="tag" id="dialogtitle"></span><a download="Rita-Wang-CV.pdf" href="/Rita-Wang-CV.pdf" class="download">Download PDF <i data-icon="down"></i></a><button onclick="dlg.close()" aria-label="Close">×</button></div><div class="viewer"></div></dialog><script is:inline src="/assets/site.js"></script>
+<dialog aria-labelledby="dialogtitle"><div class="pages"><span class="tag" id="dialogtitle"></span><button onclick="dlg.close()" aria-label="Close">×</button></div><div class="viewer"></div></dialog><script is:inline src="/assets/site.js?v=2"></script>
 </body></html>

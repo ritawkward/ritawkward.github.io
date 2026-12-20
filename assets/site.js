@@ -24,10 +24,9 @@ setInterval(()=>followClock(),15000)
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)followClock()})
 window.addEventListener('pageshow',()=>followClock())
 window.addEventListener('focus',()=>followClock())
-function show(type,title,content){dlg.className=type;$('#dialogtitle').textContent=title;$('.pages a').style.display=type==='cv'?'flex':'none';$('.viewer').innerHTML=content;if(!dlg.open)dlg.showModal();dlg.scrollTop=0;document.body.style.overflow='hidden'}
+function show(type,title,content){dlg.className=type;$('#dialogtitle').textContent=title;$('.viewer').innerHTML=content;if(!dlg.open)dlg.showModal();dlg.scrollTop=0;document.body.style.overflow='hidden'}
 dlg.onclose=()=>{if(!dlg.open)document.body.style.overflow=''}
 dlg.onclick=e=>{if(e.target===dlg)dlg.close()}
-function cv(){show('cv','Curriculum vitae','<img alt="Rita Wang CV, page 1" src="/assets/cv-1.webp"><img alt="Rita Wang CV, page 2" src="/assets/cv-2.webp">')}
 const pets=[['Everest','/assets/everest.webp','Everest, my golden retriever, has been with me since high school. He loves swimming and showers, but his absolute favorite thing in the world is people. If he likes you (and he will), he’ll turn around and wiggle his fluffy butt against your legs until you give him a good scratch.'],['Taobao','/assets/taobao.webp','Taobao is the smartest border collie you’ll ever meet. He plays with everyone and steals the cat’s food when no one is watching.'],['Baka','/assets/baka.webp','Baka is a giant Siberian cat. He’s gentle with people and absolutely ruthless with socks and stuffed animals.']]
 let current=0
 function pet(n){current=(n+3)%3;let [name,src,desc]=pets[current];show('pet','My Pets  /  '+(current+1)+' of 3',`<img alt="${name}" src="${src}"><article><div class="next"><span class="petname">${name}</span><button aria-label="Previous pet" onclick="pet(current-1)">←</button><button aria-label="Next pet" onclick="pet(current+1)">→</button></div><p>${desc}</p></article>`)}
