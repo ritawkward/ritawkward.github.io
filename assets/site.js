@@ -7,6 +7,21 @@ function filterWorks(n){all('.tabs button').forEach((b,i)=>b.setAttribute('aria-
 function menu(){let open=$('nav').classList.toggle('open');$('.menu').setAttribute('aria-expanded',open)}
 $('nav').onclick=()=>{if($('nav').classList.contains('open'))menu()}
 const dlg=$('dialog')
+// Cached homepages still have CV buttons and a download link in the pet dialog.
+const legacyCV = dlg.querySelector('a.download')
+if (legacyCV) {
+ const url = legacyCV.getAttribute('href')
+ for (const button of all('button[onclick="cv()"]')) {
+  const link = document.createElement('a')
+  link.className = button.className
+  link.href = url + '?v=21c1bd77'
+  link.target = '_blank'
+  link.rel = 'noopener noreferrer'
+  link.append(...button.childNodes)
+  button.replaceWith(link)
+ }
+ legacyCV.remove()
+}
 function toggleDial(choose){let portrait=typeof choose==='boolean'?choose:!$('.disk').classList.contains('portrait');$('.disk').classList.toggle('portrait',portrait);$('#dialtext').textContent=portrait?'Show moon':'Show portrait';$('.dial').setAttribute('aria-label',$('#dialtext').textContent)}
 function theme(day){document.body.classList.toggle('day',day);all('.switch button').forEach((b,i)=>b.setAttribute('aria-pressed',i===+(!day)));toggleDial(day)}
 // The local clock comes from the visitor's device. Recheck after sleep or time zone changes.
