@@ -1,0 +1,14 @@
+{
+  "name": "rita-wang-site",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "astro build",
+    "dev": "astro dev",
+    "prebuild": "node prep.mjs",
+    "predev": "node prep.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.2"
+  }
+}

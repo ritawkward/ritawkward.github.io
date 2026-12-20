@@ -1,0 +1,10 @@
+---
+const {item:[type,journal,title,authors,status,doi]}=Astro.props
+---
+<article class="paper" data-type={type}>
+ <div class="year">{journal}</div>
+ <h3>{title}</h3>
+ <p set:html={authors}></p>
+ {status && <p class="status">{status}</p>}
+ {doi && <a href={'https://doi.org/'+doi}>DOI</a>}
+</article>

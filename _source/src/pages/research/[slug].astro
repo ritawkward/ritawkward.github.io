@@ -1,0 +1,24 @@
+---
+import projects from '../../projects.json'
+import papers from '../../papers.json'
+import Head from '../../Head.astro'
+import Paper from '../../Paper.astro'
+export function getStaticPaths(){
+  return projects.map(project=>({params:{slug:project.slug},props:{project}}))
+}
+const {project}=Astro.props
+---
+<!doctype html>
+<html lang="en">
+<head><Head project={project}/></head>
+<body>
+<script is:inline>const hour=new Date().getHours();document.body.classList.toggle('day',hour>=7 && hour<19)</script>
+<header class="wrap"><a class="brand" href="/">Rita Wang</a><a class="inline" href="/#research">All research</a></header>
+<main class="project-page">
+<div class="tag">{project.tag}</div>
+<h1>{project.title}</h1>
+<div class="abstract" set:html={project.content}></div>
+{project.paper!==null && <section style="border:0;padding:0"><h2>Related abstract</h2><Paper item={papers[project.paper]}/></section>}
+<a class="more" href="/#about">About Rita Wang</a>
+</main>
+</body></html>

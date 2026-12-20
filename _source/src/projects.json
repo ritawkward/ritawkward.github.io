@@ -1,0 +1,34 @@
+[
+  {
+    "slug": "sweet-dreams",
+    "tag": "University of Utah · 2026 to present",
+    "title": "Sweet Dreams Study",
+    "content": "<p>We aim to identify which daily activities compete with sleep and how these trade-offs relate to cardiometabolic health. We combine time-use surveys and daily check-ins with wearable sleep data and clinical measures such as blood pressure. Our findings will help guide the design of a sleep intervention that fits women’s daily routines.</p>\n<p>I manage day-to-day data monitoring and quality control for the study. I investigate gaps in participant records, track engagement, and prepare monthly reports for the research team and community health workers. I also develop individualized feedback reports for participants.</p>",
+    "description": "How the Sweet Dreams Study examines time use, sleep and cardiometabolic health among women of color in four Utah communities.",
+    "paper": 0
+  },
+  {
+    "slug": "sleep-and-cancer",
+    "tag": "Emory University · MSPH thesis",
+    "title": "Sleep, circadian health, and cancer history",
+    "content": "<p>Using NHANES data from 2017 to March 2020, I examined associations between sleep duration, sleep debt, social jetlag, and self-reported cancer history among U.S. adults. I used survey-weighted logistic regression and built an interactive dashboard to share the results.</p><a href=\"https://ritawkward.shinyapps.io/data555-thesis-dashboard/\">Dashboard</a><a href=\"https://github.com/ritawkward/data555-thesis-shiny-dashboard\">Code</a>",
+    "description": "Rita Wang’s Emory epidemiology thesis on sleep duration, sleep debt, social jetlag and self-reported cancer history in NHANES.",
+    "paper": null
+  },
+  {
+    "slug": "copd-antibiotics",
+    "tag": "Atlanta VA Medical Center · 2024 to 2026",
+    "title": "Antibiotic prescribing in COPD",
+    "content": "<p>I compared antibiotic prescribing before and after the introduction of a clinical order set across 548 hospital admissions for COPD. The proportion of admissions with an antibiotic prescription rose from 48.2% to 60.4%.</p><a href=\"https://doi.org/10.1016/j.chest.2026.07.3286\">CHEST abstract</a>",
+    "description": "Antibiotic prescribing before and after a clinical order set for COPD at the Atlanta VA Medical Center, across 548 hospital admissions.",
+    "paper": 1
+  },
+  {
+    "slug": "prep-locator",
+    "tag": "Emory University · 2025",
+    "title": "Access to HIV prevention services",
+    "content": "<p>I worked with clinics and providers to verify HIV prevention services listed in PrEP Locator. I collected and managed survey responses in REDCap to keep the directory current.</p><a href=\"https://preplocator.org/\">Visit PrEP Locator</a>",
+    "description": "Rita Wang’s work with Emory University and clinics to maintain accurate HIV prevention information in PrEP Locator.",
+    "paper": null
+  }
+]
